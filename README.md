@@ -1,16 +1,27 @@
-# React + Vite
+**Explore the World**
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicación web desarrollada con React que permite explorar información de países de todo el mundo.
 
-Currently, two official plugins are available:
+ Demo
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+[Visitar Explore the World](http://35.255.117.77)
 
-## React Compiler
+Explore the World es una aplicación web que permite consultar información de diferentes países mediante una interfaz sencilla, intuitiva y adaptable a distintos dispositivos.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Funcionalidades
+- Visualización de países.
+- Búsqueda de países por nombre.
+- Filtrado de países por región.
+- Carga progresiva de países mediante el botón «Mostrar más».
+- Navegación entre las páginas Inicio, Países y Acerca de.
 
-## Expanding the ESLint configuration
+Crear versión de producción
+npm run build
+Los archivos de producción se generan en la carpeta `dist`.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+
+
+Proyecto
+
+Desarrollado como proyecto final del Sprint 20 de TripleTen.
