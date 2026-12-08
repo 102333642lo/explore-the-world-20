@@ -1,0 +1,56 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  width: 100%;
+  max-width: 100%;
+  min-width: 320px;
+  min-height: 100%;
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #f1f5f9;
+  color: #1d3557;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-layout__content {
+  flex: 1;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+main h2 {
+  font-size: clamp(22px, 2.3vw, 28px);
+}
+
+main p {
+  font-size: clamp(15px, 1.5vw, 18px);
+}
+
+@media (max-width: 480px) {
+  main {
+    padding: 25px 15px;
+  }
+}
+
+@media (min-width: 481px) and (max-width: 768px) {
+  main {
+    padding: 30px 20px;
+  }
+}

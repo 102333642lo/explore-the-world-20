@@ -1,0 +1,18 @@
+.about {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+.about__title {
+    margin-bottom: 20px;
+    color: #1d3557;
+    font-size: 28px;
+}
+
+.about__text {
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.6;
+}
