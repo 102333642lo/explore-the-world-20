@@ -1,0 +1,35 @@
+.about-page {
+    min-height: 65vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.about-page__content {
+    max-width: 800px;
+    text-align: center;
+}
+
+.about-page__title {
+    color: #1d3557;
+    font-size: clamp(24px, 4vw, 32px);
+    margin-bottom: 25px;
+}
+
+.about-page__description {
+    color: #64748b;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 20px;
+}
+
+@media (max-width: 600px) {
+    .about-page__title {
+        font-size: clamp(24px, 4vw, 32px);
+    }
+
+    .about-page__description {
+        font-size: 16px;
+    }
+}
